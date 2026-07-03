@@ -19,7 +19,6 @@ export const metadata: Metadata = {
 
 };
 
-<meta name="google-site-verification" content="KBKg6MnB81oX8OON_A7rda37EGXLvkJ8rgIr3EYQOjE" />
 
 export default function RootLayout({
   children,
